@@ -1,4 +1,4 @@
-Dipperin is a open source blockchain project designed for business. Visit [dipperin.com](http://dipperin.com) for more information.
+Dipperin is a open source blockchain project designed for business. Visit [www.dipperin.com](http://www.dipperin.com) for more information.
 
 ## Getting started
 1. Read the [Getting Started](https://dipperin.readthedocs.io/en/latest/index.html) documentation
