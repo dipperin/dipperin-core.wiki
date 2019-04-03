@@ -1,5 +1,5 @@
 # Website
-* [Dipperin](http://dipperin.com)
+* [Dipperin](http://www.dipperin.com)
 
 # Documentation
 * [Development docs](https://dipperin.readthedocs.io/en/latest/index.html)
